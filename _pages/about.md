@@ -20,8 +20,8 @@ redirect_from:
 I am currently a first-year M.S student in the School of Computer Science and Engineering at Macau University of Science and Technology, under the supervision of Professor [Yanyan Liang](https://fie.must.edu.mo/id-1444/person/view/id-484.html). Additionally, I completed a short term research assistant at Anhui University under the guidance of Professor [Yiwen Zhang](https://bigdata.ahu.edu.cn/). I received my Bachelor's degree in the School of Mathematical Sciences at East China Normal University. I have been invited to serve as reviewer for AAAI. My research interests primarily focus on graph recommender systems, generative recommendation and reinforcement learning for recommender system: 
 
 1. **Graph Recommendation**: Graph recommender system represents users, items and other entities as nodes, and represents the relationships between them as edges. It utilizes the graph structure to enhance the quality of recommendations. Graph neural networks are widely applied in graph recommendation to obtain high-quality embedding representations for users and items. 
-2. **Generative recommendation**: Generative recommendation utilizes generative models to generate items, contents or interaction results that users might like. Generative recommendation models are designed to learn the underlying data distribution and directly generate new content or recommendations.
-3. **Reinforcement Learning for Recommender System**: Reinforcement learning for recommender systems formulates recommendation as a sequential decision-making problem and continuously optimizes long-term rewards from user feedback.
+2. **Generative Recommendation**: Generative recommendation utilizes generative models to generate items, contents or interaction results that users might like. Generative recommendation models are designed to learn the underlying data distribution and directly generate new content or recommendations.
+3. **Multimodal Recommendation**: Reinforcement learning for recommender systems formulates recommendation as a sequential decision-making problem and continuously optimizes long-term rewards from user feedback.
 
 
 # 🔥 News
