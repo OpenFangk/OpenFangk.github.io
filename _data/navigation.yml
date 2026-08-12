@@ -4,6 +4,9 @@ main:
     url: "/#about-me"
     show_if: "id='about-me'"
 
+  - title: "CV"
+    url: "/files/Fang_Kai_CV.pdf"
+
   - title: "News"
     url: "/#-news"
     show_if: "News"
