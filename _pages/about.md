@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I`m Fang Kai (开放), currently a first-year M.S student in the School of Computer Science and Engineering at **Macau University of Science and Technology (MUST)**, under the supervision of Professor [Yanyan Liang](https://fie.must.edu.mo/id-1444/person/view/id-484.html). 
+Hi, I`m Fang Kai (开放), currently a second-year M.S student in the School of Computer Science and Engineering at **Macau University of Science and Technology (MUST)**, under the supervision of Professor [Yanyan Liang](https://fie.must.edu.mo/id-1444/person/view/id-484.html). 
 
 I received my Bachelor's degree in the School of Mathematical Sciences at **East China Normal University (ECNU)**. Additionally, I completed a short term research assistant at **Anhui University (AHU)** under the guidance of Professor [Yiwen Zhang](https://bigdata.ahu.edu.cn/). Also, I have been invited to serve as the reviewer for AAAI. 
 
