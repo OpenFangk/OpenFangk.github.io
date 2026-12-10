@@ -49,6 +49,27 @@
 }
 
 .page__content {
+  #cv,
+  .home-content h1[id] {
+    scroll-margin-top: 4rem;
+  }
+
+  #cv {
+    display: none;
+
+    &:target {
+      display: block;
+    }
+
+    &:target + .home-content {
+      display: none;
+    }
+
+    a {
+      color: inherit;
+    }
+  }
+
   #about-me{
     margin-top: -10em;
       &:before { 

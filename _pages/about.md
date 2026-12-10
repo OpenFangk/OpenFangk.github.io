@@ -1,5 +1,6 @@
 ---
 permalink: /
+layout: home
 title: ""
 excerpt: ""
 author_profile: true
@@ -33,7 +34,7 @@ My research interests primarily focus on graph recommendation, generative recomm
 - *2025.11*: &nbsp;🔥🔥 **One paper is accepted by The 40th Annual AAAI Conference on Artificial Intelligence (AAAI'26) on graph contrastive learning for recommendation.**
 
 # 📝 Publications 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/DMMRec.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='images/DMMRec.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**Towards Distribution Matching between Collaborative and  Modality Spaces for Multimodal Recommendation**](https://doi.org/10.1145/3862868.3871233)
