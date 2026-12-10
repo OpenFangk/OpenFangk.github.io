@@ -59,6 +59,12 @@ The 40th Annual AAAI Conference on Artificial Intelligence (**AAAI'26, CCF A**)
 # 📝 Other Publications 
 1. **PointCHR: Point Cloud Analysis via Curvature-Aware Hyperbolic Rectification**.
    Xinxing Yu, Liying Yang, Hao Mo, Hui Ma, **Fang Kai**, Ajian Liu,Yanyan Liang (**ICML'26, CCF A**)
- 
+
+# 🎖 Honors and Awards
+
+🏆 Bank of China Scholarship (Macau University of Science and Technology, November 2026) · [Award ceremony](https://sa.must.edu.mo/news/article/view/id-43512.html?locale=zh_MO)
+
+🏆 Outstanding Student Leader (East China Normal University, December 2020)
+
 ---
 <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=n&d=ppB4EGu5DbDdjMdfXoCfOtd5OBvDN7wtKX6mGJlKpmE'></script>
