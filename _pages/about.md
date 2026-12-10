@@ -62,7 +62,7 @@ The 40th Annual AAAI Conference on Artificial Intelligence (**AAAI'26, CCF A**)
 
 # 🎖 Honors and Awards
 
-🏆 Bank of China Scholarship (Macau University of Science and Technology, November 2026) · [Award ceremony](https://sa.must.edu.mo/news/article/view/id-43512.html?locale=zh_MO)
+🏆 Bank of China Scholarship (Macau University of Science and Technology, November 2026)
 
 🏆 Outstanding Student Leader (East China Normal University, December 2020)
 
